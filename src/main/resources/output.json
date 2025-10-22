@@ -1,0 +1,1142 @@
+{
+  "results": [
+    {
+      "graph_id": 1.0,
+      "input_stats": {
+        "vertices": 5.0,
+        "edges": 7.0
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 2.0
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 3.0
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 4.0
+          },
+          {
+            "from": "C",
+            "to": "E",
+            "weight": 7.0
+          }
+        ],
+        "total_cost": 16.0,
+        "operations_count": 31.0,
+        "operation_counts": {
+          "comparisons": 5.0,
+          "finds": 15.0,
+          "unions": 4.0,
+          "sort_ops": 7.0
+        },
+        "execution_time_ms": 0.5964,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 2.0
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 3.0
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 4.0
+          },
+          {
+            "from": "C",
+            "to": "E",
+            "weight": 7.0
+          }
+        ],
+        "total_cost": 16.0,
+        "operations_count": 22.0,
+        "operation_counts": {
+          "pq_adds": 7.0,
+          "pq_polls": 5.0,
+          "comparisons": 5.0,
+          "visits": 5.0
+        },
+        "execution_time_ms": 0.3071,
+        "valid": true
+      },
+      "costs_equal": true
+    },
+    {
+      "graph_id": 2.0,
+      "input_stats": {
+        "vertices": 3.0,
+        "edges": 3.0
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "X",
+            "to": "Y",
+            "weight": 1.0
+          },
+          {
+            "from": "Y",
+            "to": "Z",
+            "weight": 2.0
+          }
+        ],
+        "total_cost": 3.0,
+        "operations_count": 14.0,
+        "operation_counts": {
+          "comparisons": 2.0,
+          "finds": 7.0,
+          "unions": 2.0,
+          "sort_ops": 3.0
+        },
+        "execution_time_ms": 0.0263,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "X",
+            "to": "Y",
+            "weight": 1.0
+          },
+          {
+            "from": "Y",
+            "to": "Z",
+            "weight": 2.0
+          }
+        ],
+        "total_cost": 3.0,
+        "operations_count": 10.0,
+        "operation_counts": {
+          "pq_adds": 3.0,
+          "pq_polls": 2.0,
+          "comparisons": 2.0,
+          "visits": 3.0
+        },
+        "execution_time_ms": 0.013,
+        "valid": true
+      },
+      "costs_equal": true
+    },
+    {
+      "graph_id": 1.0,
+      "input_stats": {
+        "vertices": 4.0,
+        "edges": 4.0
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 2.0
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 3.0
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 5.0
+          }
+        ],
+        "total_cost": 10.0,
+        "operations_count": 23.0,
+        "operation_counts": {
+          "comparisons": 4.0,
+          "finds": 12.0,
+          "unions": 3.0,
+          "sort_ops": 4.0
+        },
+        "execution_time_ms": 0.033,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 3.0
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "weight": 2.0
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 5.0
+          }
+        ],
+        "total_cost": 10.0,
+        "operations_count": 16.0,
+        "operation_counts": {
+          "pq_adds": 4.0,
+          "pq_polls": 4.0,
+          "comparisons": 4.0,
+          "visits": 4.0
+        },
+        "execution_time_ms": 0.0227,
+        "valid": true
+      },
+      "costs_equal": true
+    },
+    {
+      "graph_id": 2.0,
+      "input_stats": {
+        "vertices": 4.0,
+        "edges": 5.0
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "W",
+            "to": "X",
+            "weight": 1.0
+          },
+          {
+            "from": "X",
+            "to": "Y",
+            "weight": 2.0
+          },
+          {
+            "from": "Y",
+            "to": "Z",
+            "weight": 3.0
+          }
+        ],
+        "total_cost": 6.0,
+        "operations_count": 24.0,
+        "operation_counts": {
+          "comparisons": 4.0,
+          "finds": 12.0,
+          "unions": 3.0,
+          "sort_ops": 5.0
+        },
+        "execution_time_ms": 0.0248,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "W",
+            "to": "X",
+            "weight": 1.0
+          },
+          {
+            "from": "X",
+            "to": "Y",
+            "weight": 2.0
+          },
+          {
+            "from": "Y",
+            "to": "Z",
+            "weight": 3.0
+          }
+        ],
+        "total_cost": 6.0,
+        "operations_count": 17.0,
+        "operation_counts": {
+          "pq_adds": 5.0,
+          "pq_polls": 4.0,
+          "comparisons": 4.0,
+          "visits": 4.0
+        },
+        "execution_time_ms": 0.0168,
+        "valid": true
+      },
+      "costs_equal": true
+    },
+    {
+      "graph_id": 3.0,
+      "input_stats": {
+        "vertices": 12.0,
+        "edges": 20.0
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "N9",
+            "to": "N10",
+            "weight": 1.54
+          },
+          {
+            "from": "N6",
+            "to": "N9",
+            "weight": 2.34
+          },
+          {
+            "from": "N2",
+            "to": "N11",
+            "weight": 3.45
+          },
+          {
+            "from": "N4",
+            "to": "N9",
+            "weight": 3.58
+          },
+          {
+            "from": "N2",
+            "to": "N8",
+            "weight": 3.82
+          },
+          {
+            "from": "N0",
+            "to": "N4",
+            "weight": 4.53
+          },
+          {
+            "from": "N3",
+            "to": "N7",
+            "weight": 5.76
+          },
+          {
+            "from": "N0",
+            "to": "N5",
+            "weight": 7.07
+          },
+          {
+            "from": "N4",
+            "to": "N11",
+            "weight": 7.41
+          },
+          {
+            "from": "N1",
+            "to": "N4",
+            "weight": 7.61
+          },
+          {
+            "from": "N1",
+            "to": "N7",
+            "weight": 9.13
+          }
+        ],
+        "total_cost": 56.24,
+        "operations_count": 85.0,
+        "operation_counts": {
+          "comparisons": 14.0,
+          "finds": 40.0,
+          "unions": 11.0,
+          "sort_ops": 20.0
+        },
+        "execution_time_ms": 0.043,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "N0",
+            "to": "N4",
+            "weight": 4.53
+          },
+          {
+            "from": "N4",
+            "to": "N9",
+            "weight": 3.58
+          },
+          {
+            "from": "N9",
+            "to": "N10",
+            "weight": 1.54
+          },
+          {
+            "from": "N6",
+            "to": "N9",
+            "weight": 2.34
+          },
+          {
+            "from": "N0",
+            "to": "N5",
+            "weight": 7.07
+          },
+          {
+            "from": "N4",
+            "to": "N11",
+            "weight": 7.41
+          },
+          {
+            "from": "N2",
+            "to": "N11",
+            "weight": 3.45
+          },
+          {
+            "from": "N2",
+            "to": "N8",
+            "weight": 3.82
+          },
+          {
+            "from": "N1",
+            "to": "N4",
+            "weight": 7.61
+          },
+          {
+            "from": "N1",
+            "to": "N7",
+            "weight": 9.13
+          },
+          {
+            "from": "N3",
+            "to": "N7",
+            "weight": 5.76
+          }
+        ],
+        "total_cost": 56.239999999999995,
+        "operations_count": 60.0,
+        "operation_counts": {
+          "pq_adds": 20.0,
+          "pq_polls": 14.0,
+          "comparisons": 14.0,
+          "visits": 12.0
+        },
+        "execution_time_ms": 0.0623,
+        "valid": true
+      },
+      "costs_equal": true
+    },
+    {
+      "graph_id": 4.0,
+      "input_stats": {
+        "vertices": 10.0,
+        "edges": 20.0
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "N0",
+            "to": "N7",
+            "weight": 1.54
+          },
+          {
+            "from": "N5",
+            "to": "N7",
+            "weight": 2.82
+          },
+          {
+            "from": "N1",
+            "to": "N6",
+            "weight": 3.06
+          },
+          {
+            "from": "N6",
+            "to": "N8",
+            "weight": 4.64
+          },
+          {
+            "from": "N1",
+            "to": "N2",
+            "weight": 7.08
+          },
+          {
+            "from": "N7",
+            "to": "N9",
+            "weight": 7.66
+          },
+          {
+            "from": "N2",
+            "to": "N7",
+            "weight": 8.17
+          },
+          {
+            "from": "N1",
+            "to": "N3",
+            "weight": 12.27
+          },
+          {
+            "from": "N3",
+            "to": "N4",
+            "weight": 17.69
+          }
+        ],
+        "total_cost": 64.92999999999999,
+        "operations_count": 84.0,
+        "operation_counts": {
+          "comparisons": 15.0,
+          "finds": 40.0,
+          "unions": 9.0,
+          "sort_ops": 20.0
+        },
+        "execution_time_ms": 0.047,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "N0",
+            "to": "N7",
+            "weight": 1.54
+          },
+          {
+            "from": "N5",
+            "to": "N7",
+            "weight": 2.82
+          },
+          {
+            "from": "N7",
+            "to": "N9",
+            "weight": 7.66
+          },
+          {
+            "from": "N2",
+            "to": "N7",
+            "weight": 8.17
+          },
+          {
+            "from": "N1",
+            "to": "N2",
+            "weight": 7.08
+          },
+          {
+            "from": "N1",
+            "to": "N6",
+            "weight": 3.06
+          },
+          {
+            "from": "N6",
+            "to": "N8",
+            "weight": 4.64
+          },
+          {
+            "from": "N1",
+            "to": "N3",
+            "weight": 12.27
+          },
+          {
+            "from": "N3",
+            "to": "N4",
+            "weight": 17.69
+          }
+        ],
+        "total_cost": 64.92999999999999,
+        "operations_count": 60.0,
+        "operation_counts": {
+          "pq_adds": 20.0,
+          "pq_polls": 15.0,
+          "comparisons": 15.0,
+          "visits": 10.0
+        },
+        "execution_time_ms": 0.0633,
+        "valid": true
+      },
+      "costs_equal": true
+    },
+    {
+      "graph_id": 5.0,
+      "input_stats": {
+        "vertices": 25.0,
+        "edges": 49.0
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "N21",
+            "to": "N24",
+            "weight": 1.11
+          },
+          {
+            "from": "N8",
+            "to": "N11",
+            "weight": 1.48
+          },
+          {
+            "from": "N1",
+            "to": "N9",
+            "weight": 1.55
+          },
+          {
+            "from": "N6",
+            "to": "N11",
+            "weight": 1.95
+          },
+          {
+            "from": "N5",
+            "to": "N18",
+            "weight": 2.19
+          },
+          {
+            "from": "N2",
+            "to": "N18",
+            "weight": 2.48
+          },
+          {
+            "from": "N10",
+            "to": "N23",
+            "weight": 2.53
+          },
+          {
+            "from": "N4",
+            "to": "N10",
+            "weight": 2.95
+          },
+          {
+            "from": "N2",
+            "to": "N12",
+            "weight": 3.03
+          },
+          {
+            "from": "N17",
+            "to": "N23",
+            "weight": 3.29
+          },
+          {
+            "from": "N8",
+            "to": "N19",
+            "weight": 4.15
+          },
+          {
+            "from": "N14",
+            "to": "N18",
+            "weight": 4.45
+          },
+          {
+            "from": "N1",
+            "to": "N16",
+            "weight": 5.34
+          },
+          {
+            "from": "N3",
+            "to": "N24",
+            "weight": 5.44
+          },
+          {
+            "from": "N2",
+            "to": "N19",
+            "weight": 5.54
+          },
+          {
+            "from": "N22",
+            "to": "N23",
+            "weight": 5.68
+          },
+          {
+            "from": "N17",
+            "to": "N19",
+            "weight": 5.72
+          },
+          {
+            "from": "N2",
+            "to": "N24",
+            "weight": 6.44
+          },
+          {
+            "from": "N0",
+            "to": "N19",
+            "weight": 7.12
+          },
+          {
+            "from": "N14",
+            "to": "N15",
+            "weight": 7.23
+          },
+          {
+            "from": "N7",
+            "to": "N13",
+            "weight": 7.69
+          },
+          {
+            "from": "N6",
+            "to": "N7",
+            "weight": 9.21
+          },
+          {
+            "from": "N12",
+            "to": "N16",
+            "weight": 10.23
+          },
+          {
+            "from": "N9",
+            "to": "N20",
+            "weight": 16.35
+          }
+        ],
+        "total_cost": 123.15,
+        "operations_count": 212.0,
+        "operation_counts": {
+          "comparisons": 38.0,
+          "finds": 101.0,
+          "unions": 24.0,
+          "sort_ops": 49.0
+        },
+        "execution_time_ms": 0.1454,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "N0",
+            "to": "N19",
+            "weight": 7.12
+          },
+          {
+            "from": "N8",
+            "to": "N19",
+            "weight": 4.15
+          },
+          {
+            "from": "N8",
+            "to": "N11",
+            "weight": 1.48
+          },
+          {
+            "from": "N6",
+            "to": "N11",
+            "weight": 1.95
+          },
+          {
+            "from": "N2",
+            "to": "N19",
+            "weight": 5.54
+          },
+          {
+            "from": "N2",
+            "to": "N18",
+            "weight": 2.48
+          },
+          {
+            "from": "N5",
+            "to": "N18",
+            "weight": 2.19
+          },
+          {
+            "from": "N2",
+            "to": "N12",
+            "weight": 3.03
+          },
+          {
+            "from": "N14",
+            "to": "N18",
+            "weight": 4.45
+          },
+          {
+            "from": "N17",
+            "to": "N19",
+            "weight": 5.72
+          },
+          {
+            "from": "N17",
+            "to": "N23",
+            "weight": 3.29
+          },
+          {
+            "from": "N10",
+            "to": "N23",
+            "weight": 2.53
+          },
+          {
+            "from": "N4",
+            "to": "N10",
+            "weight": 2.95
+          },
+          {
+            "from": "N22",
+            "to": "N23",
+            "weight": 5.68
+          },
+          {
+            "from": "N2",
+            "to": "N24",
+            "weight": 6.44
+          },
+          {
+            "from": "N21",
+            "to": "N24",
+            "weight": 1.11
+          },
+          {
+            "from": "N3",
+            "to": "N24",
+            "weight": 5.44
+          },
+          {
+            "from": "N14",
+            "to": "N15",
+            "weight": 7.23
+          },
+          {
+            "from": "N6",
+            "to": "N7",
+            "weight": 9.21
+          },
+          {
+            "from": "N7",
+            "to": "N13",
+            "weight": 7.69
+          },
+          {
+            "from": "N12",
+            "to": "N16",
+            "weight": 10.23
+          },
+          {
+            "from": "N1",
+            "to": "N16",
+            "weight": 5.34
+          },
+          {
+            "from": "N1",
+            "to": "N9",
+            "weight": 1.55
+          },
+          {
+            "from": "N9",
+            "to": "N20",
+            "weight": 16.35
+          }
+        ],
+        "total_cost": 123.15,
+        "operations_count": 150.0,
+        "operation_counts": {
+          "pq_adds": 49.0,
+          "pq_polls": 38.0,
+          "comparisons": 38.0,
+          "visits": 25.0
+        },
+        "execution_time_ms": 0.2135,
+        "valid": true
+      },
+      "costs_equal": true
+    },
+    {
+      "graph_id": 6,
+      "input_stats": {
+        "vertices": 30,
+        "edges": 105
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "N20",
+            "to": "N27",
+            "weight": 1.16
+          },
+          {
+            "from": "N5",
+            "to": "N24",
+            "weight": 1.33
+          },
+          {
+            "from": "N8",
+            "to": "N21",
+            "weight": 1.62
+          },
+          {
+            "from": "N8",
+            "to": "N23",
+            "weight": 1.64
+          },
+          {
+            "from": "N10",
+            "to": "N14",
+            "weight": 2.07
+          },
+          {
+            "from": "N7",
+            "to": "N24",
+            "weight": 2.67
+          },
+          {
+            "from": "N9",
+            "to": "N18",
+            "weight": 2.72
+          },
+          {
+            "from": "N4",
+            "to": "N23",
+            "weight": 3.11
+          },
+          {
+            "from": "N8",
+            "to": "N13",
+            "weight": 3.13
+          },
+          {
+            "from": "N6",
+            "to": "N14",
+            "weight": 3.53
+          },
+          {
+            "from": "N3",
+            "to": "N24",
+            "weight": 3.99
+          },
+          {
+            "from": "N0",
+            "to": "N3",
+            "weight": 4.12
+          },
+          {
+            "from": "N11",
+            "to": "N25",
+            "weight": 4.62
+          },
+          {
+            "from": "N6",
+            "to": "N21",
+            "weight": 4.83
+          },
+          {
+            "from": "N21",
+            "to": "N22",
+            "weight": 4.96
+          },
+          {
+            "from": "N11",
+            "to": "N22",
+            "weight": 5.0
+          },
+          {
+            "from": "N9",
+            "to": "N26",
+            "weight": 5.24
+          },
+          {
+            "from": "N20",
+            "to": "N25",
+            "weight": 5.35
+          },
+          {
+            "from": "N2",
+            "to": "N8",
+            "weight": 5.63
+          },
+          {
+            "from": "N25",
+            "to": "N26",
+            "weight": 5.78
+          },
+          {
+            "from": "N19",
+            "to": "N23",
+            "weight": 6.15
+          },
+          {
+            "from": "N3",
+            "to": "N23",
+            "weight": 6.31
+          },
+          {
+            "from": "N0",
+            "to": "N17",
+            "weight": 6.7
+          },
+          {
+            "from": "N9",
+            "to": "N28",
+            "weight": 7.94
+          },
+          {
+            "from": "N20",
+            "to": "N29",
+            "weight": 8.57
+          },
+          {
+            "from": "N1",
+            "to": "N13",
+            "weight": 9.98
+          },
+          {
+            "from": "N1",
+            "to": "N12",
+            "weight": 10.21
+          },
+          {
+            "from": "N16",
+            "to": "N25",
+            "weight": 10.32
+          },
+          {
+            "from": "N15",
+            "to": "N21",
+            "weight": 13.95
+          }
+        ],
+        "total_cost": 152.63,
+        "operations_count": 359,
+        "operation_counts": {
+          "comparisons": 65,
+          "finds": 160,
+          "unions": 29,
+          "sort_ops": 105
+        },
+        "execution_time_ms": 0.2548,
+        "valid": true
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "N0",
+            "to": "N3",
+            "weight": 4.12
+          },
+          {
+            "from": "N3",
+            "to": "N24",
+            "weight": 3.99
+          },
+          {
+            "from": "N5",
+            "to": "N24",
+            "weight": 1.33
+          },
+          {
+            "from": "N7",
+            "to": "N24",
+            "weight": 2.67
+          },
+          {
+            "from": "N3",
+            "to": "N23",
+            "weight": 6.31
+          },
+          {
+            "from": "N8",
+            "to": "N23",
+            "weight": 1.64
+          },
+          {
+            "from": "N8",
+            "to": "N21",
+            "weight": 1.62
+          },
+          {
+            "from": "N4",
+            "to": "N23",
+            "weight": 3.11
+          },
+          {
+            "from": "N8",
+            "to": "N13",
+            "weight": 3.13
+          },
+          {
+            "from": "N6",
+            "to": "N21",
+            "weight": 4.83
+          },
+          {
+            "from": "N6",
+            "to": "N14",
+            "weight": 3.53
+          },
+          {
+            "from": "N10",
+            "to": "N14",
+            "weight": 2.07
+          },
+          {
+            "from": "N21",
+            "to": "N22",
+            "weight": 4.96
+          },
+          {
+            "from": "N11",
+            "to": "N22",
+            "weight": 5.0
+          },
+          {
+            "from": "N11",
+            "to": "N25",
+            "weight": 4.62
+          },
+          {
+            "from": "N20",
+            "to": "N25",
+            "weight": 5.35
+          },
+          {
+            "from": "N20",
+            "to": "N27",
+            "weight": 1.16
+          },
+          {
+            "from": "N2",
+            "to": "N8",
+            "weight": 5.63
+          },
+          {
+            "from": "N25",
+            "to": "N26",
+            "weight": 5.78
+          },
+          {
+            "from": "N9",
+            "to": "N26",
+            "weight": 5.24
+          },
+          {
+            "from": "N9",
+            "to": "N18",
+            "weight": 2.72
+          },
+          {
+            "from": "N19",
+            "to": "N23",
+            "weight": 6.15
+          },
+          {
+            "from": "N0",
+            "to": "N17",
+            "weight": 6.7
+          },
+          {
+            "from": "N9",
+            "to": "N28",
+            "weight": 7.94
+          },
+          {
+            "from": "N20",
+            "to": "N29",
+            "weight": 8.57
+          },
+          {
+            "from": "N1",
+            "to": "N13",
+            "weight": 9.98
+          },
+          {
+            "from": "N1",
+            "to": "N12",
+            "weight": 10.21
+          },
+          {
+            "from": "N16",
+            "to": "N25",
+            "weight": 10.32
+          },
+          {
+            "from": "N15",
+            "to": "N21",
+            "weight": 13.95
+          }
+        ],
+        "total_cost": 152.62999999999997,
+        "operations_count": 265,
+        "operation_counts": {
+          "pq_adds": 105,
+          "pq_polls": 65,
+          "comparisons": 65,
+          "visits": 30
+        },
+        "execution_time_ms": 0.4698,
+        "valid": true
+      },
+      "costs_equal": true
+    }
+  ]
+}

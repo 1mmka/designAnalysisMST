@@ -1,0 +1,843 @@
+{
+  "graphs": [
+    {
+      "id": 5,
+      "nodes": [
+        "N0",
+        "N1",
+        "N2",
+        "N3",
+        "N4",
+        "N5",
+        "N6",
+        "N7",
+        "N8",
+        "N9",
+        "N10",
+        "N11",
+        "N12",
+        "N13",
+        "N14",
+        "N15",
+        "N16",
+        "N17",
+        "N18",
+        "N19",
+        "N20",
+        "N21",
+        "N22",
+        "N23",
+        "N24"
+      ],
+      "edges": [
+        {
+          "from": "N0",
+          "to": "N7",
+          "weight": 18.09
+        },
+        {
+          "from": "N0",
+          "to": "N19",
+          "weight": 7.12
+        },
+        {
+          "from": "N0",
+          "to": "N20",
+          "weight": 16.59
+        },
+        {
+          "from": "N0",
+          "to": "N23",
+          "weight": 15.82
+        },
+        {
+          "from": "N1",
+          "to": "N9",
+          "weight": 1.55
+        },
+        {
+          "from": "N1",
+          "to": "N12",
+          "weight": 17.25
+        },
+        {
+          "from": "N1",
+          "to": "N16",
+          "weight": 5.34
+        },
+        {
+          "from": "N2",
+          "to": "N12",
+          "weight": 3.03
+        },
+        {
+          "from": "N2",
+          "to": "N18",
+          "weight": 2.48
+        },
+        {
+          "from": "N2",
+          "to": "N19",
+          "weight": 5.54
+        },
+        {
+          "from": "N2",
+          "to": "N24",
+          "weight": 6.44
+        },
+        {
+          "from": "N3",
+          "to": "N19",
+          "weight": 10.56
+        },
+        {
+          "from": "N3",
+          "to": "N24",
+          "weight": 5.44
+        },
+        {
+          "from": "N4",
+          "to": "N10",
+          "weight": 2.95
+        },
+        {
+          "from": "N4",
+          "to": "N14",
+          "weight": 20.54
+        },
+        {
+          "from": "N4",
+          "to": "N19",
+          "weight": 6.4
+        },
+        {
+          "from": "N4",
+          "to": "N20",
+          "weight": 18.54
+        },
+        {
+          "from": "N5",
+          "to": "N8",
+          "weight": 7.44
+        },
+        {
+          "from": "N5",
+          "to": "N9",
+          "weight": 15.9
+        },
+        {
+          "from": "N5",
+          "to": "N18",
+          "weight": 2.19
+        },
+        {
+          "from": "N6",
+          "to": "N7",
+          "weight": 9.21
+        },
+        {
+          "from": "N6",
+          "to": "N8",
+          "weight": 6.9
+        },
+        {
+          "from": "N6",
+          "to": "N10",
+          "weight": 10.33
+        },
+        {
+          "from": "N6",
+          "to": "N11",
+          "weight": 1.95
+        },
+        {
+          "from": "N6",
+          "to": "N14",
+          "weight": 20.71
+        },
+        {
+          "from": "N6",
+          "to": "N17",
+          "weight": 7.53
+        },
+        {
+          "from": "N6",
+          "to": "N24",
+          "weight": 12.78
+        },
+        {
+          "from": "N7",
+          "to": "N13",
+          "weight": 7.69
+        },
+        {
+          "from": "N7",
+          "to": "N19",
+          "weight": 16.55
+        },
+        {
+          "from": "N7",
+          "to": "N23",
+          "weight": 10.79
+        },
+        {
+          "from": "N8",
+          "to": "N11",
+          "weight": 1.48
+        },
+        {
+          "from": "N8",
+          "to": "N19",
+          "weight": 4.15
+        },
+        {
+          "from": "N9",
+          "to": "N20",
+          "weight": 16.35
+        },
+        {
+          "from": "N9",
+          "to": "N24",
+          "weight": 10.88
+        },
+        {
+          "from": "N10",
+          "to": "N16",
+          "weight": 19.61
+        },
+        {
+          "from": "N10",
+          "to": "N23",
+          "weight": 2.53
+        },
+        {
+          "from": "N11",
+          "to": "N15",
+          "weight": 18.74
+        },
+        {
+          "from": "N12",
+          "to": "N16",
+          "weight": 10.23
+        },
+        {
+          "from": "N12",
+          "to": "N18",
+          "weight": 12.78
+        },
+        {
+          "from": "N12",
+          "to": "N21",
+          "weight": 9.97
+        },
+        {
+          "from": "N14",
+          "to": "N15",
+          "weight": 7.23
+        },
+        {
+          "from": "N14",
+          "to": "N18",
+          "weight": 4.45
+        },
+        {
+          "from": "N14",
+          "to": "N23",
+          "weight": 18.53
+        },
+        {
+          "from": "N15",
+          "to": "N22",
+          "weight": 13.83
+        },
+        {
+          "from": "N17",
+          "to": "N19",
+          "weight": 5.72
+        },
+        {
+          "from": "N17",
+          "to": "N23",
+          "weight": 3.29
+        },
+        {
+          "from": "N20",
+          "to": "N23",
+          "weight": 17.97
+        },
+        {
+          "from": "N21",
+          "to": "N24",
+          "weight": 1.11
+        },
+        {
+          "from": "N22",
+          "to": "N23",
+          "weight": 5.68
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nodes": [
+        "N0",
+        "N1",
+        "N2",
+        "N3",
+        "N4",
+        "N5",
+        "N6",
+        "N7",
+        "N8",
+        "N9",
+        "N10",
+        "N11",
+        "N12",
+        "N13",
+        "N14",
+        "N15",
+        "N16",
+        "N17",
+        "N18",
+        "N19",
+        "N20",
+        "N21",
+        "N22",
+        "N23",
+        "N24",
+        "N25",
+        "N26",
+        "N27",
+        "N28",
+        "N29"
+      ],
+      "edges": [
+        {
+          "from": "N0",
+          "to": "N3",
+          "weight": 4.12
+        },
+        {
+          "from": "N0",
+          "to": "N17",
+          "weight": 6.7
+        },
+        {
+          "from": "N0",
+          "to": "N20",
+          "weight": 17.74
+        },
+        {
+          "from": "N0",
+          "to": "N24",
+          "weight": 12.37
+        },
+        {
+          "from": "N0",
+          "to": "N25",
+          "weight": 19.88
+        },
+        {
+          "from": "N0",
+          "to": "N27",
+          "weight": 11.99
+        },
+        {
+          "from": "N1",
+          "to": "N4",
+          "weight": 15.9
+        },
+        {
+          "from": "N1",
+          "to": "N8",
+          "weight": 11.76
+        },
+        {
+          "from": "N1",
+          "to": "N10",
+          "weight": 14.58
+        },
+        {
+          "from": "N1",
+          "to": "N12",
+          "weight": 10.21
+        },
+        {
+          "from": "N1",
+          "to": "N13",
+          "weight": 9.98
+        },
+        {
+          "from": "N1",
+          "to": "N17",
+          "weight": 10.29
+        },
+        {
+          "from": "N1",
+          "to": "N23",
+          "weight": 12.47
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "weight": 12.64
+        },
+        {
+          "from": "N2",
+          "to": "N6",
+          "weight": 13.49
+        },
+        {
+          "from": "N2",
+          "to": "N8",
+          "weight": 5.63
+        },
+        {
+          "from": "N2",
+          "to": "N11",
+          "weight": 7.62
+        },
+        {
+          "from": "N2",
+          "to": "N17",
+          "weight": 19.12
+        },
+        {
+          "from": "N2",
+          "to": "N21",
+          "weight": 12.45
+        },
+        {
+          "from": "N2",
+          "to": "N22",
+          "weight": 17.53
+        },
+        {
+          "from": "N2",
+          "to": "N25",
+          "weight": 18.81
+        },
+        {
+          "from": "N2",
+          "to": "N26",
+          "weight": 15.45
+        },
+        {
+          "from": "N2",
+          "to": "N28",
+          "weight": 14.06
+        },
+        {
+          "from": "N3",
+          "to": "N7",
+          "weight": 19.21
+        },
+        {
+          "from": "N3",
+          "to": "N8",
+          "weight": 18.93
+        },
+        {
+          "from": "N3",
+          "to": "N10",
+          "weight": 14.64
+        },
+        {
+          "from": "N3",
+          "to": "N15",
+          "weight": 15.77
+        },
+        {
+          "from": "N3",
+          "to": "N23",
+          "weight": 6.31
+        },
+        {
+          "from": "N3",
+          "to": "N24",
+          "weight": 3.99
+        },
+        {
+          "from": "N4",
+          "to": "N8",
+          "weight": 13.17
+        },
+        {
+          "from": "N4",
+          "to": "N17",
+          "weight": 9.06
+        },
+        {
+          "from": "N4",
+          "to": "N18",
+          "weight": 15.78
+        },
+        {
+          "from": "N4",
+          "to": "N23",
+          "weight": 3.11
+        },
+        {
+          "from": "N5",
+          "to": "N10",
+          "weight": 17.62
+        },
+        {
+          "from": "N5",
+          "to": "N19",
+          "weight": 13.82
+        },
+        {
+          "from": "N5",
+          "to": "N24",
+          "weight": 1.33
+        },
+        {
+          "from": "N5",
+          "to": "N25",
+          "weight": 13.41
+        },
+        {
+          "from": "N5",
+          "to": "N27",
+          "weight": 10.45
+        },
+        {
+          "from": "N6",
+          "to": "N14",
+          "weight": 3.53
+        },
+        {
+          "from": "N6",
+          "to": "N19",
+          "weight": 19.17
+        },
+        {
+          "from": "N6",
+          "to": "N21",
+          "weight": 4.83
+        },
+        {
+          "from": "N6",
+          "to": "N23",
+          "weight": 18.39
+        },
+        {
+          "from": "N7",
+          "to": "N16",
+          "weight": 11.57
+        },
+        {
+          "from": "N7",
+          "to": "N20",
+          "weight": 9.61
+        },
+        {
+          "from": "N7",
+          "to": "N24",
+          "weight": 2.67
+        },
+        {
+          "from": "N8",
+          "to": "N13",
+          "weight": 3.13
+        },
+        {
+          "from": "N8",
+          "to": "N19",
+          "weight": 15.79
+        },
+        {
+          "from": "N8",
+          "to": "N21",
+          "weight": 1.62
+        },
+        {
+          "from": "N8",
+          "to": "N23",
+          "weight": 1.64
+        },
+        {
+          "from": "N8",
+          "to": "N25",
+          "weight": 15.47
+        },
+        {
+          "from": "N8",
+          "to": "N26",
+          "weight": 17.19
+        },
+        {
+          "from": "N9",
+          "to": "N10",
+          "weight": 19.3
+        },
+        {
+          "from": "N9",
+          "to": "N13",
+          "weight": 7.98
+        },
+        {
+          "from": "N9",
+          "to": "N18",
+          "weight": 2.72
+        },
+        {
+          "from": "N9",
+          "to": "N23",
+          "weight": 14.69
+        },
+        {
+          "from": "N9",
+          "to": "N25",
+          "weight": 18.57
+        },
+        {
+          "from": "N9",
+          "to": "N26",
+          "weight": 5.24
+        },
+        {
+          "from": "N9",
+          "to": "N28",
+          "weight": 7.94
+        },
+        {
+          "from": "N10",
+          "to": "N14",
+          "weight": 2.07
+        },
+        {
+          "from": "N10",
+          "to": "N20",
+          "weight": 13.62
+        },
+        {
+          "from": "N10",
+          "to": "N23",
+          "weight": 14.51
+        },
+        {
+          "from": "N10",
+          "to": "N24",
+          "weight": 13.15
+        },
+        {
+          "from": "N10",
+          "to": "N25",
+          "weight": 7.34
+        },
+        {
+          "from": "N10",
+          "to": "N29",
+          "weight": 9.11
+        },
+        {
+          "from": "N11",
+          "to": "N17",
+          "weight": 13.81
+        },
+        {
+          "from": "N11",
+          "to": "N22",
+          "weight": 5.0
+        },
+        {
+          "from": "N11",
+          "to": "N23",
+          "weight": 6.69
+        },
+        {
+          "from": "N11",
+          "to": "N25",
+          "weight": 4.62
+        },
+        {
+          "from": "N11",
+          "to": "N26",
+          "weight": 7.08
+        },
+        {
+          "from": "N11",
+          "to": "N28",
+          "weight": 18.59
+        },
+        {
+          "from": "N12",
+          "to": "N21",
+          "weight": 14.8
+        },
+        {
+          "from": "N12",
+          "to": "N26",
+          "weight": 10.26
+        },
+        {
+          "from": "N12",
+          "to": "N28",
+          "weight": 19.6
+        },
+        {
+          "from": "N13",
+          "to": "N21",
+          "weight": 14.24
+        },
+        {
+          "from": "N13",
+          "to": "N26",
+          "weight": 10.51
+        },
+        {
+          "from": "N14",
+          "to": "N18",
+          "weight": 13.85
+        },
+        {
+          "from": "N14",
+          "to": "N19",
+          "weight": 16.57
+        },
+        {
+          "from": "N14",
+          "to": "N20",
+          "weight": 17.4
+        },
+        {
+          "from": "N14",
+          "to": "N27",
+          "weight": 14.61
+        },
+        {
+          "from": "N15",
+          "to": "N21",
+          "weight": 13.95
+        },
+        {
+          "from": "N15",
+          "to": "N27",
+          "weight": 16.36
+        },
+        {
+          "from": "N16",
+          "to": "N25",
+          "weight": 10.32
+        },
+        {
+          "from": "N16",
+          "to": "N29",
+          "weight": 19.08
+        },
+        {
+          "from": "N17",
+          "to": "N23",
+          "weight": 17.18
+        },
+        {
+          "from": "N17",
+          "to": "N24",
+          "weight": 11.99
+        },
+        {
+          "from": "N18",
+          "to": "N20",
+          "weight": 9.14
+        },
+        {
+          "from": "N18",
+          "to": "N22",
+          "weight": 15.21
+        },
+        {
+          "from": "N18",
+          "to": "N29",
+          "weight": 10.53
+        },
+        {
+          "from": "N19",
+          "to": "N23",
+          "weight": 6.15
+        },
+        {
+          "from": "N19",
+          "to": "N24",
+          "weight": 13.22
+        },
+        {
+          "from": "N19",
+          "to": "N25",
+          "weight": 10.22
+        },
+        {
+          "from": "N20",
+          "to": "N22",
+          "weight": 14.69
+        },
+        {
+          "from": "N20",
+          "to": "N23",
+          "weight": 5.39
+        },
+        {
+          "from": "N20",
+          "to": "N25",
+          "weight": 5.35
+        },
+        {
+          "from": "N20",
+          "to": "N27",
+          "weight": 1.16
+        },
+        {
+          "from": "N20",
+          "to": "N28",
+          "weight": 10.74
+        },
+        {
+          "from": "N20",
+          "to": "N29",
+          "weight": 8.57
+        },
+        {
+          "from": "N21",
+          "to": "N22",
+          "weight": 4.96
+        },
+        {
+          "from": "N22",
+          "to": "N24",
+          "weight": 17.94
+        },
+        {
+          "from": "N22",
+          "to": "N25",
+          "weight": 10.7
+        },
+        {
+          "from": "N23",
+          "to": "N24",
+          "weight": 16.84
+        },
+        {
+          "from": "N24",
+          "to": "N25",
+          "weight": 6.43
+        },
+        {
+          "from": "N24",
+          "to": "N28",
+          "weight": 14.06
+        },
+        {
+          "from": "N25",
+          "to": "N26",
+          "weight": 5.78
+        },
+        {
+          "from": "N26",
+          "to": "N28",
+          "weight": 20.32
+        }
+      ]
+    }
+  ]
+}
